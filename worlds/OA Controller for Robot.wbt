@@ -1,0 +1,1152 @@
+#VRML_SIM R2023b utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/appearances/protos/Parquetry.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/appearances/protos/BrushedAluminium.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/vehicles/protos/abstract/GenericTireAppearance.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/appearances/protos/SolarCell.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/appearances/protos/CorrugatedPvc.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/appearances/protos/Plastic.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.18719147813176829 0.04829640237814451 -0.9811354687463767 2.6457174019643386
+  position 1.9007655916770807 1.0189080001348685 1.016768452851839
+}
+DEF boxes Group {
+  children [
+    Solid {
+      translation -1.78682 -1.58754 0.1
+      rotation 0 0 1 0.261799
+      children [
+        DEF BOX_SHAPE Shape {
+          appearance PBRAppearance {
+            baseColorMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_base_color.jpg"
+              ]
+            }
+            roughnessMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_roughness.jpg"
+              ]
+            }
+            metalness 0
+            normalMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_normal.jpg"
+              ]
+            }
+            occlusionMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_occlusion.jpg"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.2 0.2 0.2
+          }
+        }
+      ]
+      name "wooden box(19)"
+      model "wooden box"
+      boundingObject USE BOX_SHAPE
+      recognitionColors [
+        0 0 0
+      ]
+    }
+    Solid {
+      translation -1.37694 -0.721797 0.1
+      rotation 0 0 1 0.261799
+      children [
+        DEF BOX_SHAPE Shape {
+          appearance PBRAppearance {
+            baseColorMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_base_color.jpg"
+              ]
+            }
+            roughnessMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_roughness.jpg"
+              ]
+            }
+            metalness 0
+            normalMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_normal.jpg"
+              ]
+            }
+            occlusionMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_occlusion.jpg"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.2 0.2 0.2
+          }
+        }
+      ]
+      name "wooden box(18)"
+      model "wooden box"
+      boundingObject USE BOX_SHAPE
+      recognitionColors [
+        0 0 0
+      ]
+    }
+    Solid {
+      translation -0.959458 -1.31394 0.1
+      rotation 0 0 1 0.261799
+      children [
+        DEF BOX_SHAPE Shape {
+          appearance PBRAppearance {
+            baseColorMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_base_color.jpg"
+              ]
+            }
+            roughnessMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_roughness.jpg"
+              ]
+            }
+            metalness 0
+            normalMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_normal.jpg"
+              ]
+            }
+            occlusionMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_occlusion.jpg"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.2 0.2 0.2
+          }
+        }
+      ]
+      name "wooden box(17)"
+      model "wooden box"
+      boundingObject USE BOX_SHAPE
+      recognitionColors [
+        0 0 0
+      ]
+    }
+    Solid {
+      translation 1.58327 0.0920918 0.1
+      rotation 0 0 1 0.261799
+      children [
+        DEF BOX_SHAPE Shape {
+          appearance PBRAppearance {
+            baseColorMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_base_color.jpg"
+              ]
+            }
+            roughnessMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_roughness.jpg"
+              ]
+            }
+            metalness 0
+            normalMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_normal.jpg"
+              ]
+            }
+            occlusionMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_occlusion.jpg"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.2 0.2 0.2
+          }
+        }
+      ]
+      name "wooden box(16)"
+      model "wooden box"
+      boundingObject USE BOX_SHAPE
+      recognitionColors [
+        0 0 0
+      ]
+    }
+    Solid {
+      translation 0.382476 -0.912937 0.1
+      rotation 0 0 1 0.261799
+      children [
+        DEF BOX_SHAPE Shape {
+          appearance PBRAppearance {
+            baseColorMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_base_color.jpg"
+              ]
+            }
+            roughnessMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_roughness.jpg"
+              ]
+            }
+            metalness 0
+            normalMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_normal.jpg"
+              ]
+            }
+            occlusionMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_occlusion.jpg"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.2 0.2 0.2
+          }
+        }
+      ]
+      name "wooden box(15)"
+      model "wooden box"
+      boundingObject USE BOX_SHAPE
+      recognitionColors [
+        0 0 0
+      ]
+    }
+    Solid {
+      translation -0.982023 0.315768 0.1
+      rotation 0 0 1 0.261799
+      children [
+        DEF BOX_SHAPE Shape {
+          appearance PBRAppearance {
+            baseColorMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_base_color.jpg"
+              ]
+            }
+            roughnessMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_roughness.jpg"
+              ]
+            }
+            metalness 0
+            normalMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_normal.jpg"
+              ]
+            }
+            occlusionMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_occlusion.jpg"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.2 0.2 0.2
+          }
+        }
+      ]
+      name "wooden box(14)"
+      model "wooden box"
+      boundingObject USE BOX_SHAPE
+      recognitionColors [
+        0 0 0
+      ]
+    }
+    Solid {
+      translation -0.629157 0.969354 0.1
+      rotation 0 0 1 0.261799
+      children [
+        DEF BOX_SHAPE Shape {
+          appearance PBRAppearance {
+            baseColorMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_base_color.jpg"
+              ]
+            }
+            roughnessMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_roughness.jpg"
+              ]
+            }
+            metalness 0
+            normalMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_normal.jpg"
+              ]
+            }
+            occlusionMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_occlusion.jpg"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.2 0.2 0.2
+          }
+        }
+      ]
+      name "wooden box(13)"
+      model "wooden box"
+      boundingObject USE BOX_SHAPE
+      recognitionColors [
+        0 0 0
+      ]
+    }
+    Solid {
+      translation -0.485017 -0.534563 0.1
+      rotation 0 0 1 0.261799
+      children [
+        DEF BOX_SHAPE Shape {
+          appearance PBRAppearance {
+            baseColorMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_base_color.jpg"
+              ]
+            }
+            roughnessMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_roughness.jpg"
+              ]
+            }
+            metalness 0
+            normalMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_normal.jpg"
+              ]
+            }
+            occlusionMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_occlusion.jpg"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.2 0.2 0.2
+          }
+        }
+      ]
+      name "wooden box(12)"
+      model "wooden box"
+      boundingObject USE BOX_SHAPE
+      recognitionColors [
+        0 0 0
+      ]
+    }
+    Solid {
+      translation -1.57577 0.135982 0.1
+      rotation 0 0 1 0.261799
+      children [
+        DEF BOX_SHAPE Shape {
+          appearance PBRAppearance {
+            baseColorMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_base_color.jpg"
+              ]
+            }
+            roughnessMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_roughness.jpg"
+              ]
+            }
+            metalness 0
+            normalMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_normal.jpg"
+              ]
+            }
+            occlusionMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_occlusion.jpg"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.2 0.2 0.2
+          }
+        }
+      ]
+      name "wooden box(11)"
+      model "wooden box"
+      boundingObject USE BOX_SHAPE
+      recognitionColors [
+        0 0 0
+      ]
+    }
+    Solid {
+      translation -0.273101 -1.59593 0.1
+      rotation 0 0 1 0.261799
+      children [
+        DEF BOX_SHAPE Shape {
+          appearance PBRAppearance {
+            baseColorMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_base_color.jpg"
+              ]
+            }
+            roughnessMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_roughness.jpg"
+              ]
+            }
+            metalness 0
+            normalMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_normal.jpg"
+              ]
+            }
+            occlusionMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_occlusion.jpg"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.2 0.2 0.2
+          }
+        }
+      ]
+      name "wooden box(10)"
+      model "wooden box"
+      boundingObject USE BOX_SHAPE
+      recognitionColors [
+        0 0 0
+      ]
+    }
+    Solid {
+      translation -1.32814 1.41368 0.1
+      rotation 0 0 1 0.261799
+      children [
+        DEF BOX_SHAPE Shape {
+          appearance PBRAppearance {
+            baseColorMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_base_color.jpg"
+              ]
+            }
+            roughnessMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_roughness.jpg"
+              ]
+            }
+            metalness 0
+            normalMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_normal.jpg"
+              ]
+            }
+            occlusionMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_occlusion.jpg"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.2 0.2 0.2
+          }
+        }
+      ]
+      name "wooden box(9)"
+      model "wooden box"
+      boundingObject USE BOX_SHAPE
+      recognitionColors [
+        0 0 0
+      ]
+    }
+    Solid {
+      translation 1.44384 -0.701041 0.1
+      rotation 0 0 1 0.261799
+      children [
+        DEF BOX_SHAPE Shape {
+          appearance PBRAppearance {
+            baseColorMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_base_color.jpg"
+              ]
+            }
+            roughnessMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_roughness.jpg"
+              ]
+            }
+            metalness 0
+            normalMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_normal.jpg"
+              ]
+            }
+            occlusionMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_occlusion.jpg"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.2 0.2 0.2
+          }
+        }
+      ]
+      name "wooden box(7)"
+      model "wooden box"
+      boundingObject USE BOX_SHAPE
+      recognitionColors [
+        0 0 0
+      ]
+    }
+    Solid {
+      translation 1.16089 -1.61548 0.1
+      rotation 0 0 1 0.261799
+      children [
+        DEF BOX_SHAPE Shape {
+          appearance PBRAppearance {
+            baseColorMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_base_color.jpg"
+              ]
+            }
+            roughnessMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_roughness.jpg"
+              ]
+            }
+            metalness 0
+            normalMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_normal.jpg"
+              ]
+            }
+            occlusionMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_occlusion.jpg"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.2 0.2 0.2
+          }
+        }
+      ]
+      name "wooden box(6)"
+      model "wooden box"
+      boundingObject USE BOX_SHAPE
+      recognitionColors [
+        0 0 0
+      ]
+    }
+    Solid {
+      translation 0.280845 1.66878 0.1
+      rotation 0 0 1 0.261799
+      children [
+        DEF BOX_SHAPE Shape {
+          appearance PBRAppearance {
+            baseColorMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_base_color.jpg"
+              ]
+            }
+            roughnessMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_roughness.jpg"
+              ]
+            }
+            metalness 0
+            normalMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_normal.jpg"
+              ]
+            }
+            occlusionMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_occlusion.jpg"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.2 0.2 0.2
+          }
+        }
+      ]
+      name "wooden box(5)"
+      model "wooden box"
+      boundingObject USE BOX_SHAPE
+      recognitionColors [
+        0 0 0
+      ]
+    }
+    Solid {
+      translation 0.539658 0.702795 0.1
+      rotation 0 0 1 0.261799
+      children [
+        DEF BOX_SHAPE Shape {
+          appearance PBRAppearance {
+            baseColorMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_base_color.jpg"
+              ]
+            }
+            roughnessMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_roughness.jpg"
+              ]
+            }
+            metalness 0
+            normalMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_normal.jpg"
+              ]
+            }
+            occlusionMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_occlusion.jpg"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.2 0.2 0.2
+          }
+        }
+      ]
+      name "wooden box(8)"
+      model "wooden box"
+      boundingObject USE BOX_SHAPE
+      recognitionColors [
+        0 0 0
+      ]
+    }
+    Solid {
+      translation -0.0881984 0.534568 0.1
+      rotation 0 0 1 0.261799
+      children [
+        DEF BOX_SHAPE Shape {
+          appearance PBRAppearance {
+            baseColorMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_base_color.jpg"
+              ]
+            }
+            roughnessMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_roughness.jpg"
+              ]
+            }
+            metalness 0
+            normalMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_normal.jpg"
+              ]
+            }
+            occlusionMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_occlusion.jpg"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.2 0.2 0.2
+          }
+        }
+      ]
+      name "wooden box(1)"
+      model "wooden box"
+      boundingObject USE BOX_SHAPE
+      recognitionColors [
+        0 0 0
+      ]
+    }
+    Solid {
+      translation 0.70529 0.0845994 0.1
+      rotation 0 0 1 0.261799
+      children [
+        DEF BOX_SHAPE Shape {
+          appearance PBRAppearance {
+            baseColorMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_base_color.jpg"
+              ]
+            }
+            roughnessMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_roughness.jpg"
+              ]
+            }
+            metalness 0
+            normalMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_normal.jpg"
+              ]
+            }
+            occlusionMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_occlusion.jpg"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.2 0.2 0.2
+          }
+        }
+      ]
+      name "wooden box(2)"
+      model "wooden box"
+      boundingObject USE BOX_SHAPE
+      recognitionColors [
+        0 0 0
+      ]
+    }
+    Solid {
+      translation 1.18293 1.39284 0.1
+      rotation 0 0 1 0.261799
+      children [
+        DEF BOX_SHAPE Shape {
+          appearance PBRAppearance {
+            baseColorMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_base_color.jpg"
+              ]
+            }
+            roughnessMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_roughness.jpg"
+              ]
+            }
+            metalness 0
+            normalMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_normal.jpg"
+              ]
+            }
+            occlusionMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_occlusion.jpg"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.2 0.2 0.2
+          }
+        }
+      ]
+      name "wooden box(3)"
+      model "wooden box"
+      boundingObject USE BOX_SHAPE
+      recognitionColors [
+        0 0 0
+      ]
+    }
+    Solid {
+      translation 1.6618 0.765326 0.1
+      rotation 0 0 1 0.261799
+      children [
+        DEF BOX_SHAPE Shape {
+          appearance PBRAppearance {
+            baseColorMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_base_color.jpg"
+              ]
+            }
+            roughnessMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_roughness.jpg"
+              ]
+            }
+            metalness 0
+            normalMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_normal.jpg"
+              ]
+            }
+            occlusionMap ImageTexture {
+              url [
+                "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/factory/containers/protos/textures/wooden_box_occlusion.jpg"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.2 0.2 0.2
+          }
+        }
+      ]
+      name "wooden box(4)"
+      model "wooden box"
+      boundingObject USE BOX_SHAPE
+      recognitionColors [
+        0 0 0
+      ]
+    }
+  ]
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 5 5
+  floorAppearance Parquetry {
+    type "light strip"
+  }
+  wallAppearance BrushedAluminium {
+    colorOverride 0 0 0
+    textureTransform TextureTransform {
+      scale 10 10
+    }
+  }
+}
+Robot {
+  translation -0.100984 0.0211346 0.0488074
+  rotation 0.007042602395783552 -0.0013117704462438573 -0.9999743401756824 -0.009725307179586196
+  children [
+    DEF tail_light Group {
+      children [
+        Solid {
+          translation 0.15 1.10196e-07 -0.03
+          rotation 1 0 0 1.5708
+          children [
+            DEF rod Shape {
+              appearance PBRAppearance {
+              }
+              geometry Capsule {
+                height 0.14
+                radius 0.003
+              }
+            }
+          ]
+          name "frontrod"
+          boundingObject USE rod
+          physics Physics {
+          }
+        }
+        Solid {
+          translation 0.15 1.10196e-07 -0.022
+          rotation 1 0 0 1.5708
+          children [
+            DEF rod Shape {
+              appearance PBRAppearance {
+              }
+              geometry Capsule {
+                height 0.04
+                radius 0.003
+              }
+            }
+          ]
+          name "frontrod01"
+          boundingObject USE rod
+          physics Physics {
+          }
+        }
+        Solid {
+          translation -0.15 0.06 -0.02
+          children [
+            DEF tl Shape {
+              appearance PBRAppearance {
+                baseColor 1 0 0
+                metalness 0
+              }
+              geometry Box {
+                size 0.004 0.02 0.01
+              }
+            }
+          ]
+          name "tl00"
+          boundingObject USE tl
+          physics Physics {
+          }
+        }
+        Solid {
+          translation -0.15 -0.06 -0.02
+          children [
+            DEF tl Shape {
+              appearance PBRAppearance {
+                baseColor 1 0 0
+                metalness 0
+              }
+              geometry Box {
+                size 0.004 0.02 0.01
+              }
+            }
+          ]
+          name "tl01"
+          boundingObject USE tl
+          physics Physics {
+          }
+        }
+      ]
+    }
+    Solid {
+      translation 0.13 6.12382e-08 0.05
+      rotation 1 1.88117e-06 -9.58979e-09 -1.5707953071795862
+      children [
+        DEF s1 Solid {
+          translation 0 0.008 0.014
+          rotation 1 0 0 1.5708
+          children [
+            DEF support01 Shape {
+              appearance PBRAppearance {
+                roughness 1
+                metalness 0
+              }
+              geometry Cylinder {
+                height 0.015
+                radius 0.002
+              }
+            }
+          ]
+          name "s1(1)"
+          boundingObject USE support01
+          physics Physics {
+          }
+        }
+        DEF s0 Solid {
+          translation 0 0.008 -0.014
+          rotation 1 0 0 1.5708
+          children [
+            DEF support01 Shape {
+              appearance PBRAppearance {
+                roughness 1
+                metalness 0
+              }
+              geometry Cylinder {
+                height 0.015
+                radius 0.002
+              }
+            }
+          ]
+          name "s1(2)"
+          boundingObject USE support01
+          physics Physics {
+          }
+        }
+        DEF cam_body Solid {
+          children [
+            DEF cam Shape {
+              appearance Plastic {
+                colorOverride 0 0 0
+              }
+              geometry Sphere {
+                radius 0.01
+              }
+            }
+          ]
+          name "cam_body(1)"
+          boundingObject USE cam
+          physics Physics {
+          }
+        }
+        Solid {
+          translation 0.0084 0 0
+          children [
+            DEF focus Shape {
+              appearance Plastic {
+                colorOverride 0.478431 0.478431 0.478431
+              }
+              geometry Sphere {
+                radius 0.003
+              }
+            }
+          ]
+          name "camera_main"
+          boundingObject USE focus
+          physics Physics {
+          }
+        }
+        DEF main_frame Shape {
+          appearance CorrugatedPvc {
+            colorOverride 1 1 0
+          }
+          geometry Capsule {
+            height 0.026
+            radius 0.004
+          }
+        }
+      ]
+      name "camera body"
+      boundingObject USE main_frame
+      physics Physics {
+      }
+    }
+    Camera {
+      translation 0.144 1.01962e-08 0.05
+      rotation -0.21512092122552964 0.4015768529478039 -0.8902016740197793 5.30716e-06
+      fieldOfView 1
+      width 640
+      height 640
+      recognition Recognition {
+        frameThickness 3
+      }
+    }
+    DistanceSensor {
+      translation 0.15 -0.03 0
+      rotation 0 0 1 -0.8831853071795859
+      children [
+        DEF ds00 Shape {
+          appearance SolarCell {
+            textureTransform TextureTransform {
+            }
+          }
+          geometry Sphere {
+            radius 0.01
+          }
+        }
+      ]
+      name "ds00"
+      boundingObject USE ds00
+      physics Physics {
+      }
+    }
+    DistanceSensor {
+      translation 0.15 0.03 -6.16856e-10
+      rotation 0 0 1 0.8831853071795859
+      children [
+        DEF ds00 Shape {
+          appearance SolarCell {
+            textureTransform TextureTransform {
+            }
+          }
+          geometry Sphere {
+            radius 0.01
+          }
+        }
+      ]
+      name "ds01"
+      boundingObject USE ds00
+      physics Physics {
+      }
+    }
+    DEF w01 HingeJoint {
+      jointParameters HingeJointParameters {
+        position -0.783035458720686
+        axis 0 1 0
+        anchor -0.08 0.09 0
+      }
+      device [
+        RotationalMotor {
+          name "w01"
+        }
+      ]
+      endPoint Solid {
+        translation -0.08001384834186996 0.09000000005937803 1.3914483660854943e-05
+        rotation 0.28021963054883126 0.6787774105744172 -0.6787769777688144 2.595164841272903
+        children [
+          DEF wheel Shape {
+            appearance GenericTireAppearance {
+            }
+            geometry Cylinder {
+              height 0.03
+              radius 0.05
+            }
+          }
+        ]
+        boundingObject USE wheel
+        physics Physics {
+        }
+      }
+    }
+    DEF w02 HingeJoint {
+      jointParameters HingeJointParameters {
+        position 4.81076718630209
+        axis 0 1 0
+        anchor -0.08 -0.09 0
+      }
+      device [
+        RotationalMotor {
+          name "w02"
+        }
+      ]
+      endPoint Solid {
+        translation -0.08001954698494565 -0.08999999994058974 1.9296135798416415e-06
+        rotation -0.5395035922994698 -0.5953720131068134 0.5953721860358511 4.131093267000793
+        children [
+          DEF wheel Shape {
+            appearance GenericTireAppearance {
+            }
+            geometry Cylinder {
+              height 0.03
+              radius 0.05
+            }
+          }
+        ]
+        name "w02"
+        boundingObject USE wheel
+        physics Physics {
+        }
+      }
+    }
+    DEF w03 HingeJoint {
+      jointParameters HingeJointParameters {
+        position -0.7830330706544839
+        axis 0 1 0
+        anchor 0.08 0.09 0
+      }
+      device [
+        RotationalMotor {
+          name "w03"
+        }
+      ]
+      endPoint Solid {
+        translation 0.07998619517199461 0.09000000005919187 1.3870828251674098e-05
+        rotation 0.280218756015338 0.6787775910377647 -0.6787771583385709 2.59516646251127
+        children [
+          DEF wheel Shape {
+            appearance GenericTireAppearance {
+            }
+            geometry Cylinder {
+              height 0.03
+              radius 0.05
+            }
+          }
+        ]
+        name "solid(1)"
+        boundingObject USE wheel
+        physics Physics {
+        }
+      }
+    }
+    DEF w04 HingeJoint {
+      jointParameters HingeJointParameters {
+        position 4.810768905960632
+        axis 0 1 0
+        anchor 0.08 -0.09 0
+      }
+      device [
+        RotationalMotor {
+          name "w04"
+        }
+      ]
+      endPoint Solid {
+        translation 0.07998051435825833 -0.08999999994077588 1.9235918330765553e-06
+        rotation -0.5395029311613277 -0.5953723125692922 0.5953724856711373 4.131092243124282
+        children [
+          DEF wheel Shape {
+            appearance GenericTireAppearance {
+            }
+            geometry Cylinder {
+              height 0.03
+              radius 0.05
+            }
+          }
+        ]
+        name "solid(3)"
+        boundingObject USE wheel
+        physics Physics {
+        }
+      }
+    }
+    DEF main_body Shape {
+      appearance CorrugatedPvc {
+        colorOverride 0.513726 0.513726 0.513726
+      }
+      geometry Box {
+        size 0.3 0.15 0.07
+      }
+    }
+  ]
+  boundingObject USE main_body
+  physics Physics {
+    mass 5
+  }
+  controller "OAR"
+}
